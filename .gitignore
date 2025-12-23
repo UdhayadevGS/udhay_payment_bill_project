@@ -1,0 +1,15 @@
+# Virtual env
+.venv/
+
+# Private & sensitive files
+private/
+*.docx
+*.doc
+
+# Outputs
+outputs/
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
